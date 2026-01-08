@@ -80,3 +80,11 @@ Este repositorio contiene materiales, ejercicios y recursos que utilizo en clase
 ### 📝 Licencia
 
 El material de este repositorio está disponible para uso educativo.
+
+---
+
+### 💻 Gist
+🔗 https://gist.github.com/Jose-GG
+
+---
+
